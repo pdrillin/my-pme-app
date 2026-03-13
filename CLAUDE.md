@@ -180,12 +180,12 @@ L'option **génération IA (DALL-E)** est réservée pour une fonctionnalité pr
 - [x] Entités + migrations
 - [x] Authentification JWT
 - [x] Génération de posts via OpenAI
-- [ ] Upload de photos
-- [ ] Suggestions photos via Pexels
+- [x] Upload de photos
+- [x] Suggestions photos via Pexels
 
 ### Mois 2 — La valeur
-- [ ] Calendrier éditorial simple
-- [ ] Historique des contenus générés
+- [x] Calendrier éditorial simple
+- [x] Historique des contenus générés
 - [ ] Intégration Stripe (plans gratuit/starter/pro)
 - [ ] Frontend Vue.js + Inertia.js
 

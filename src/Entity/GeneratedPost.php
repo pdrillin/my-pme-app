@@ -32,6 +32,10 @@ class GeneratedPost
     #[Groups(['post:read'])]
     private ?string $imageUrl = null;
 
+    #[ORM\Column(nullable: true)]
+    #[Groups(['post:read'])]
+    private ?\DateTimeImmutable $scheduledAt = null;
+
     #[ORM\Column]
     #[Groups(['post:read'])]
     private \DateTimeImmutable $createdAt;
@@ -58,6 +62,9 @@ class GeneratedPost
 
     public function getImageUrl(): ?string { return $this->imageUrl; }
     public function setImageUrl(?string $imageUrl): static { $this->imageUrl = $imageUrl; return $this; }
+
+    public function getScheduledAt(): ?\DateTimeImmutable { return $this->scheduledAt; }
+    public function setScheduledAt(?\DateTimeImmutable $scheduledAt): static { $this->scheduledAt = $scheduledAt; return $this; }
 
     public function getCreatedAt(): \DateTimeImmutable { return $this->createdAt; }
 
